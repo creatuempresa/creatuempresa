@@ -75,7 +75,7 @@
             <p style="font-family:'Poppins',sans-serif;font-weight:600;font-size:clamp(26px,2.8vw,34px);line-height:1.1;color:{{ o.color }};">{{ o.precio }}</p>
           </div>
           <p style="font-size:14px;font-weight:600;line-height:1.55;color:#6B655C;flex:1;">{{ o.detalle }}</p>
-          <a href="{{ o.href }}" target="_blank" rel="noopener" style="text-align:center;background:{{ o.color }};color:#FFFFFF;font-size:15px;font-weight:800;padding:17px 26px;border-radius:999px;box-shadow:0 4px 0 rgba(0,0,0,.12);transition:transform .18s;" style-hover="transform:translateY(-3px);color:#FFFFFF;">{{ o.cta }}</a>
+          <a href="{{ o.href }}" target="_blank" rel="noopener" tabindex="{{ o.tab }}" aria-disabled="{{ o.off }}" style="{{ o.extra }}text-align:center;background:{{ o.color }};color:#FFFFFF;font-size:15px;font-weight:800;padding:17px 26px;border-radius:999px;box-shadow:0 4px 0 rgba(0,0,0,.12);transition:transform .18s;" style-hover="transform:translateY(-3px);color:#FFFFFF;">{{ o.cta }}</a>
           <p style="text-align:center;font-size:12px;font-weight:700;color:#D8D2C8;">{{ o.nota }}</p>
         </div>
       </sc-for>
@@ -239,15 +239,15 @@ class Component extends DCLogic {
           nombre: 'Your book', tag: 'Coming soon on Amazon', color: '#35AEC1',
           precio: 'Coming soon',
           detalle: 'Soon you will be able to buy your printed copy of this ally on your journey to create your company on Amazon, with worldwide shipping.',
-          cta: 'Coming soon', nota: "Write to us and we'll let you know when it's out",
-          href: 'mailto:libro@creatuempresa.ai?subject=Let%20me%20know%20when%20the%20book%20is%20on%20Amazon'
+          cta: 'Coming soon', nota: 'Soon on Amazon',
+          href: '#', tab: '-1', off: 'true', extra: 'pointer-events:none;cursor:default;'
         },
         {
           nombre: 'Printed packs', tag: 'Schools, foundations and bookstores', color: '#7A5AA5',
           precio: 'Contact us',
           detalle: "Write to us if you need the printed edition in bulk and we'll build an offer that fits you.",
           cta: 'Request a meeting', nota: 'We reply the same day',
-          href: 'mailto:libro@creatuempresa.ai?subject=Printed%20packs'
+          href: 'mailto:libro@creatuempresa.ai?subject=Printed%20packs', tab: '0', off: 'false', extra: ''
         }
       ],
       faqs: [

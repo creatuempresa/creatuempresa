@@ -80,7 +80,7 @@
             <p style="font-family:'Poppins',sans-serif;font-weight:600;font-size:clamp(26px,2.8vw,34px);line-height:1.1;color:{{ o.color }};">{{ o.precio }}</p>
           </div>
           <p style="font-size:14px;font-weight:600;line-height:1.55;color:#6B655C;flex:1;">{{ o.detalle }}</p>
-          <a href="{{ o.href }}" target="_blank" rel="noopener" style="text-align:center;background:{{ o.color }};color:#FFFFFF;font-size:15px;font-weight:800;padding:17px 26px;border-radius:999px;box-shadow:0 4px 0 rgba(0,0,0,.12);transition:transform .18s;" style-hover="transform:translateY(-3px);color:#FFFFFF;">{{ o.cta }}</a>
+          <a href="{{ o.href }}" target="_blank" rel="noopener" tabindex="{{ o.tab }}" aria-disabled="{{ o.off }}" style="{{ o.extra }}text-align:center;background:{{ o.color }};color:#FFFFFF;font-size:15px;font-weight:800;padding:17px 26px;border-radius:999px;box-shadow:0 4px 0 rgba(0,0,0,.12);transition:transform .18s;" style-hover="transform:translateY(-3px);color:#FFFFFF;">{{ o.cta }}</a>
           <p style="text-align:center;font-size:12px;font-weight:700;color:#D8D2C8;">{{ o.nota }}</p>
         </div>
       </sc-for>
@@ -244,15 +244,15 @@ class Component extends DCLogic {
           nombre: 'Tu libro', tag: 'Próximamente en Amazon', color: '#35AEC1',
           precio: 'Próximamente',
           detalle: 'Muy pronto podrás comprar en Amazon tu copia impresa de este aliado en tu camino para crear tu empresa, con envíos a todo el mundo.',
-          cta: 'Próximamente', nota: 'Escríbenos y te avisamos cuando esté disponible',
-          href: 'mailto:libro@creatuempresa.ai?subject=Avisarme%20cuando%20el%20libro%20est%C3%A9%20en%20Amazon'
+          cta: 'Próximamente', nota: 'Muy pronto en Amazon',
+          href: '#', tab: '-1', off: 'true', extra: 'pointer-events:none;cursor:default;'
         },
         {
           nombre: 'Packs impresos', tag: 'Colegios, fundaciones y librerías', color: '#7A5AA5',
           precio: 'Consultar',
           detalle: 'Escríbenos si buscas la edición impresa por cantidad y armamos una propuesta a tu medida.',
           cta: 'Pedir una reunión', nota: 'Te respondemos el mismo día',
-          href: 'mailto:libro@creatuempresa.ai?subject=Packs%20impresos'
+          href: 'mailto:libro@creatuempresa.ai?subject=Packs%20impresos', tab: '0', off: 'false', extra: ''
         }
       ],
       faqs: [
