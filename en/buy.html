@@ -113,8 +113,8 @@ section#top h1,section#top p,section#top a{position:relative!important;z-index:2
           </div>
           <div style="display:flex;flex-direction:column;gap:6px;">
             <p style="font-size:11px;font-weight:700;color:{{ o.color }};">{{ o.tag }}</p>
-            <p style="font-family:'Literata',sans-serif;font-weight:400;font-size:23px;line-height:1.1;">{{ o.nombre }}</p>
             <p style="font-family:'Literata',sans-serif;font-weight:500;font-size:40px;line-height:1.1;color:{{ o.color }};">{{ o.precio }}</p>
+            <p style="font-family:'Literata',sans-serif;font-weight:400;font-size:23px;line-height:1.1;">{{ o.nombre }}</p>
           </div>
           <p style="font-size:15px;font-weight:400;line-height:1.55;color:#6B655C;flex:1;">{{ o.detalle }}</p>
           <a href="{{ o.href }}" target="_blank" rel="noopener" tabindex="{{ o.tab }}" aria-disabled="{{ o.off }}" style="{{ o.extra }}text-align:center;background:{{ o.color }};color:#FFFFFF;font-size:15px;font-weight:700;padding:17px 26px;border-radius:999px;box-shadow:0 4px 0 rgba(0,0,0,.12);transition:transform .18s;" style-hover="transform:translateY(-3px);color:#FFFFFF;">{{ o.cta }}</a>
@@ -188,8 +188,8 @@ section#top h1,section#top p,section#top a{position:relative!important;z-index:2
         </div>
         <div style="display:flex;flex-direction:column;gap:10px;">
           <p style="font-size:11px;font-weight:700;color:#26231F;">Buy</p>
-          <a href="/en/buy" style="color:#26231F;" style-hover="color:#F3D22E;">Plans</a>
-          <a href="mailto:libro@creatuempresa.ai?subject=Printed%20packs" style="color:#26231F;" style-hover="color:#F3D22E;">Printed packs</a>
+          <a href="/en/buy" style="color:#26231F;" style-hover="color:#F3D22E;">Digital book</a>
+          <a href="/en/buy" style="color:#26231F;" style-hover="color:#F3D22E;">Printed book</a>
         </div>
         <div style="display:flex;flex-direction:column;gap:10px;">
           <p style="font-size:11px;font-weight:700;color:#26231F;">Behind it</p>
@@ -278,23 +278,22 @@ class Component extends DCLogic {
       })),
       opciones: [
         {
-          nombre: 'Your book', tag: 'Coming soon on Amazon', color: '#35AEC1',
+          nombre: 'For 12 months', tag: 'Digital annual', color: '#35AEC1',
           precio: 'Coming soon',
-          detalle: 'Soon you will be able to buy your printed copy of this ally on your journey to create your company on Amazon, with worldwide shipping.',
-          cta: 'Coming soon', nota: 'Soon on Amazon',
+          detalle: 'Interactive e-book with AI tutor.',
+          cta: 'Coming soon', nota: 'Very soon',
           href: '#', tab: '-1', off: 'true', extra: 'pointer-events:none;cursor:default;'
         },
         {
-          nombre: 'Printed packs', tag: 'Schools, foundations and bookstores', color: '#7A5AA5',
-          precio: 'Contact us',
-          detalle: "Write to us if you need the printed edition in bulk and we'll build an offer that fits you.",
+          nombre: 'For life', tag: 'Printed on Amazon', color: '#7A5AA5',
+          precio: 'Coming soon',
+          detalle: 'Special discounts for schools, foundations and organizations.',
           cta: 'Coming soon', nota: 'Very soon',
           href: '#', tab: '-1', off: 'true', extra: 'pointer-events:none;cursor:default;'
         }
       ],
       faqs: [
         { q: 'What age is it for?', a: 'It\'s designed for kids ages +10. It\'s also lovely to read and play together as a family or with friends.' },
-        { q: 'Are there bulk discounts?', a: 'Yes. Discounts start at 10 copies, with the Printed packs and a per-copy price based on quantity.' },
         { q: 'Is it available in other languages?', a: 'We\'re working on translating the book into other languages. If you\'d like it in a particular language, please write to us. We\'d love to hear from you and let you know when that version is available.' },
         { q: 'Is the book inclusive?', a: 'Yes. It was designed so every child can enjoy playing at creating their business, respecting their own pace, interests and ways of learning. It offers clear explanations, visual support, hands-on activities and a step-by-step path. Its approach aims to include children with different learning profiles, such as dyslexia, dyscalculia, autism (ASD), ADHD and 2E (twice-exceptional) profiles.' }
       ]
